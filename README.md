@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/sirishamulakala7/dsa/tree/master/0001-two-sum) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/sirishamulakala7/dsa/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/sirishamulakala7/dsa/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0992-subarrays-with-k-different-integers](https://github.com/sirishamulakala7/dsa/tree/master/0992-subarrays-with-k-different-integers) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/sirishamulakala7/dsa/tree/master/0001-two-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/sirishamulakala7/dsa/tree/master/0992-subarrays-with-k-different-integers) |
 | [2104-sum-of-subarray-ranges](https://github.com/sirishamulakala7/dsa/tree/master/2104-sum-of-subarray-ranges) |
 ## Counting
