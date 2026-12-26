@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/sirishamulakala7/dsa/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/sirishamulakala7/dsa/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0992-subarrays-with-k-different-integers](https://github.com/sirishamulakala7/dsa/tree/master/0992-subarrays-with-k-different-integers) |
+| [1248-count-number-of-nice-subarrays](https://github.com/sirishamulakala7/dsa/tree/master/1248-count-number-of-nice-subarrays) |
 | [3325-count-substrings-with-k-frequency-characters-i](https://github.com/sirishamulakala7/dsa/tree/master/3325-count-substrings-with-k-frequency-characters-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sirishamulakala7/dsa/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/sirishamulakala7/dsa/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/sirishamulakala7/dsa/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0992-subarrays-with-k-different-integers](https://github.com/sirishamulakala7/dsa/tree/master/0992-subarrays-with-k-different-integers) |
+| [1248-count-number-of-nice-subarrays](https://github.com/sirishamulakala7/dsa/tree/master/1248-count-number-of-nice-subarrays) |
 | [3325-count-substrings-with-k-frequency-characters-i](https://github.com/sirishamulakala7/dsa/tree/master/3325-count-substrings-with-k-frequency-characters-i) |
 ## Divide and Conquer
 |  |
@@ -38,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/sirishamulakala7/dsa/tree/master/0001-two-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/sirishamulakala7/dsa/tree/master/0992-subarrays-with-k-different-integers) |
+| [1248-count-number-of-nice-subarrays](https://github.com/sirishamulakala7/dsa/tree/master/1248-count-number-of-nice-subarrays) |
 | [2104-sum-of-subarray-ranges](https://github.com/sirishamulakala7/dsa/tree/master/2104-sum-of-subarray-ranges) |
 ## Counting
 |  |
@@ -69,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/sirishamulakala7/dsa/tree/master/0002-add-two-numbers) |
+| [1248-count-number-of-nice-subarrays](https://github.com/sirishamulakala7/dsa/tree/master/1248-count-number-of-nice-subarrays) |
 ## Recursion
 |  |
 | ------- |
@@ -89,4 +93,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sirishamulakala7/dsa/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Prefix Sum
+|  |
+| ------- |
+| [1248-count-number-of-nice-subarrays](https://github.com/sirishamulakala7/dsa/tree/master/1248-count-number-of-nice-subarrays) |
 <!---LeetCode Topics End-->
