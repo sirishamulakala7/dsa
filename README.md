@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/sirishamulakala7/dsa/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/sirishamulakala7/dsa/tree/master/0278-first-bad-version) |
 | [0713-subarray-product-less-than-k](https://github.com/sirishamulakala7/dsa/tree/master/0713-subarray-product-less-than-k) |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/sirishamulakala7/dsa/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
 ## Queue
@@ -129,4 +130,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/sirishamulakala7/dsa/tree/master/0862-shortest-subarray-with-sum-at-least-k) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sirishamulakala7/dsa/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
