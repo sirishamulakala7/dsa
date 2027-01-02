@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/sirishamulakala7/dsa/tree/master/0002-add-two-numbers) |
+| [0007-reverse-integer](https://github.com/sirishamulakala7/dsa/tree/master/0007-reverse-integer) |
 | [1248-count-number-of-nice-subarrays](https://github.com/sirishamulakala7/dsa/tree/master/1248-count-number-of-nice-subarrays) |
 ## Recursion
 |  |
