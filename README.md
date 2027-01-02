@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/sirishamulakala7/dsa/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0992-subarrays-with-k-different-integers](https://github.com/sirishamulakala7/dsa/tree/master/0992-subarrays-with-k-different-integers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/sirishamulakala7/dsa/tree/master/1248-count-number-of-nice-subarrays) |
+| [1796-second-largest-digit-in-a-string](https://github.com/sirishamulakala7/dsa/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sirishamulakala7/dsa/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3325-count-substrings-with-k-frequency-characters-i](https://github.com/sirishamulakala7/dsa/tree/master/3325-count-substrings-with-k-frequency-characters-i) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sirishamulakala7/dsa/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0006-zigzag-conversion](https://github.com/sirishamulakala7/dsa/tree/master/0006-zigzag-conversion) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/sirishamulakala7/dsa/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/sirishamulakala7/dsa/tree/master/0438-find-all-anagrams-in-a-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/sirishamulakala7/dsa/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sirishamulakala7/dsa/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3325-count-substrings-with-k-frequency-characters-i](https://github.com/sirishamulakala7/dsa/tree/master/3325-count-substrings-with-k-frequency-characters-i) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/sirishamulakala7/dsa/tree/master/3517-smallest-palindromic-rearrangement-i) |
